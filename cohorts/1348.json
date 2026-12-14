@@ -1060,6 +1060,7 @@
               "STANDARD_CONCEPT_CAPTION": "Standard",
               "VOCABULARY_ID": "RxNorm"
             },
+            "isExcluded": true,
             "includeDescendants": true
           },
           {
@@ -1195,6 +1196,7 @@
               "STANDARD_CONCEPT_CAPTION": "Standard",
               "VOCABULARY_ID": "RxNorm"
             },
+            "isExcluded": true,
             "includeDescendants": true
           },
           {
@@ -1240,6 +1242,7 @@
               "STANDARD_CONCEPT_CAPTION": "Standard",
               "VOCABULARY_ID": "RxNorm"
             },
+            "isExcluded": true,
             "includeDescendants": true
           },
           {
